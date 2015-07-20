@@ -1,11 +1,11 @@
-* `hasChip`: number -> boolean  
-* `getChCount`: _ -> number  
-* `getTrackChs`: _ -> \[\[number\]\]  
-* `newTrack`: _ -> table  
-* `newFTM`: _ -> table  
-* `loadFTI`: string -> table  
+* `FTM:hasChip`: (`ch`: number) -> boolean  
+* `FTM:getChCount`: nil -> number  
+* `FTM:getTrackChs`: nil -> table  
+* `FTM:newTrack`: nil -> table  
+* `FTM:newFTM`: nil -> table  
+* `FTM:loadFTI`: (`name`: string) -> table  
   Not implemented.
-* `saveFTI`: string -> _  
+* `FTM:saveFTI`: (`name`: string) -> _  
   Not implemented.
-* `loadFTM`: string -> table  
-* `saveFTM`: string -> _  
+* `FTM:loadFTM`: (`name`: string) -> table  
+* `FTM:saveFTM`: (`name`: string) -> _  
