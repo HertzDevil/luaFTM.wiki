@@ -3,12 +3,21 @@
 * `param`: table  
   A table containing top-level parameters of the module.
  * `chip`: number  
+   An integer where each bit corresponds to usage of an expansion chip as indicated by the [NSF specification](http://wiki.nesdev.com/w/index.php/NSF).
  * `machine`: string  
+   The name of the machine type of the module. The supported values are "NTSC" (default) and "PAL".
  * `rate`: number  
+   The refresh rate of the module. If this value is equal to 0, the default refresh rate for the current machine should be assumed.
  * `newVibrato`: boolean  
+   Whether the module uses the new vibrato style (up / down) or the old style (one-way).
  * `highlight`: sequence  
+   A sequence where the n-th value is the global n-th row highlight interval.
  * `FxxSplit`: number  
+   The split point for the Fxx effect such that any effect parameter greater than or equal to this value will be treated as a tempo effect, or a speed effect otherwise.
  * `namcoCh`: number  
+   The number of N163 channels present in the module. It must be set to 0 if the N163 chip is not used.
+ * `chcount`: number  
+   The number of channels present in the module.
 * `info`: table  
   A table containing module information.
  * `title`: string  
@@ -38,7 +47,7 @@
      * `(numeric)`: sequence  
        * `(numeric)`: table  
  * `groove`: boolean  
-   The initial tempo type of the track, using the `speed` field as groove index if **true**, or ticks per row if **false**.
+   Whether the `speed` field is used as the initial groove index (**true**), or ticks per row (**false**).
 * `inst`: table  
 * `seqAPU`: table  
 * `dpcm`: table  
