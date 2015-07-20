@@ -1,9 +1,9 @@
-* `new`: table, number, number, number -> table  
-* `__tostring`: nil -> string  
-* `get`: number -> table  
-* `set`: number, table -> nil  
-* `globalFX`: nil -> table  
-* `step`: bool -> nil  
-* `stepBack`: nil -> nil  
+* `rowView:new`: (`ftm`: table, `track`: number, `frame`: number, `row`: number) -> table  
+* `rowView:__tostring`: nil -> string  
+* `rowView:get`: (`ch`: number) -> table  
+* `rowView:set`: (`ch`: number, `t`: table) -> nil  
+* `rowView:globalFX`: nil -> table  
+* `rowView:step`: (`play`: bool) -> nil  
+* `rowView:stepBack`: nil -> nil  
   Not implemented.
-* `display`: number, number -> string  
+* `rowView:display`: (`f`: number, `e`: number) -> string  
