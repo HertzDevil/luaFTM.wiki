@@ -44,18 +44,20 @@ A table containing all track data of the FTM, indexed by track number.
     The list of pattern indices of the current frame, indexed by channel position.
   * `pattern`: sequence  
   The list of pattern data of the track, indexed by channel position.
-    * `(numeric)`: sequence  
+    * `(numeric)`: table  
     The list of patterns of the current channel, indexed by pattern number.
       * `(numeric)`: table  
       A table containing all rows of the current pattern, indexed by row number.
-        * `note`: number  
-        * `oct`: number  
-        * `inst`: number  
-        * `vol`: number  
-        * `fx`: table  
-        A table containing all effect columns of the current note, indexed by column position.
-          * `name`: number  
-          * `param`: number  
+        * `(numeric)`: table  
+        A table containing note data of the current row.
+          * `note`: number  
+          * `oct`: number  
+          * `inst`: number  
+          * `vol`: number  
+          * `fx`: table  
+          A table containing all effect columns of the current note, indexed by column position.
+            * `name`: number  
+            * `param`: number  
   * `groove`: boolean  
   Whether the `speed` field is used as the initial groove index (**true**), or ticks per row (**false**).
 * `inst`: table  
